@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TEST 3.0.4 is an internet-native creative studio making 3D mascots, short-form series and websites.">
+  <meta name="theme-color" content="#0c0ce7">
+  <title>TEST 3.0.4 — Internet-native creative studio</title>
+  <link rel="icon" href="assets/orb.webp">
+  <link rel="preload" href="assets/reel-poster.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=3" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="hero">
+    <div class="reel" aria-hidden="true">
+      <video id="reel" muted loop playsinline preload="metadata" poster="assets/reel-poster.webp" src="assets/reel.mp4"></video>
+      <iframe id="vimeo" data-src="https://player.vimeo.com/video/1250804223?background=1&amp;autoplay=1&amp;muted=1&amp;loop=1&amp;playsinline=1&amp;dnt=1" title="TEST 3.0.4 background showreel" tabindex="-1" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="hero-content wrap">
+      <p class="kicker pixel">Internet-native creative studio</p>
+      <h1>TEST <span>3.0.4</span></h1>
+      <p class="offer">3D characters, short-form series and websites for brands.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="section-head wrap">
+        <h2 id="work-title">Selected work</h2>
+      </div>
+      <div class="gallery">
+        <div class="case-track">
+          <article class="case sid" tabindex="0" aria-labelledby="sid-title">
+            <img src="assets/sid.webp" alt="SID with spiked hair, a 404 pendant and a TEST 3.0.4 shirt" width="622" height="1100">
+            <div class="case-label"><h3 id="sid-title">SID</h3></div>
+          </article>
+          <article class="case windows" tabindex="0" aria-labelledby="windows-title">
+            <img src="assets/windows-error.webp" alt="Purple-haired Y2K character with Tamagotchi earrings" loading="lazy" width="1480" height="1366">
+            <div class="case-label"><h3 id="windows-title">Windows Error</h3></div>
+          </article>
+          <article class="case portrait" tabindex="0" aria-labelledby="third-title">
+            <img src="assets/remus.webp" alt="Remus in gold armor with white wings" loading="lazy" width="1480" height="1246">
+            <div class="case-label"><h3 id="third-title">Remus</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-labelledby="services-title">
+      <div class="section-head wrap">
+        <h2 id="services-title">Services</h2>
+      </div>
+      <div class="console wrap">
+        <div class="device">
+          <div class="device-top" aria-hidden="true"><span class="device-title pixel">Services</span></div>
+          <fieldset class="service-options" aria-label="Select a service">
+            <label><input type="radio" name="service" value="smm" checked><span>SMM</span></label>
+            <label><input type="radio" name="service" value="mascots"><span>Mascots</span></label>
+            <label><input type="radio" name="service" value="web"><span>Web Development</span></label>
+            <label><input type="radio" name="service" value="cartoons"><span>Cartoons</span></label>
+            <label><input type="radio" name="service" value="mods"><span>Game Mods</span></label>
+          </fieldset>
+          <div class="device-screen device-screen-left" aria-hidden="true"></div>
+          <div class="device-screen device-screen-right" aria-hidden="true"></div>
+          <div class="device-base" aria-hidden="true"></div>
+          <div class="device-controls" aria-label="Browse services">
+            <button type="button" id="previous-service" aria-label="Previous service"></button>
+            <button type="button" id="next-service" aria-label="Next service"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main wrap">
+      <h2><a href="https://t.me/danyamaltsev" target="_blank" rel="noopener" aria-label="Let’s work on Telegram">Let’s <span>work.</span></a></h2>
+      <figure class="footer-art">
+        <img src="assets/contact-art.webp" alt="Front and back of Vlad Chok’s Tamagotchi render in a retro Windows dialog" width="1485" height="1550" loading="lazy">
+      </figure>
+    </div>
+  </footer>
+</body>
+</html>
